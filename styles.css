@@ -1,8 +1,8 @@
 :root {
   --bg: #ffffff;
   --text: #222222;
-  --header-bg: #f4f4f4;
-  --header-border: #dddddd;
+  --header-bg: #dddddd;
+  --header-border: #ffffff;
   --nav-bg: #222222;
   --nav-hover: #444444;
   --heading-border: #dddddd;
@@ -20,8 +20,8 @@
 [data-theme="dark"] {
   --bg: #1a1a1a;
   --text: #e0e0e0;
-  --header-bg: #242424;
-  --header-border: #3a3a3a;
+  --header-bg: #3a3a3a;
+  --header-border: #1a1a1a;
   --nav-bg: #111111;
   --nav-hover: #333333;
   --heading-border: #3a3a3a;
@@ -80,16 +80,27 @@ img.theme-icon-dark {
     url('background.jpg') center / cover no-repeat;
   color: #ffffff;
   text-align: center;
-  padding: 4.5rem 1rem 6.5rem;
-  min-height: 60vh;
+  padding: 0 1rem;
+  height: 60vh;
   display: flex;
   align-items: center;
   justify-content: center;
   box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.hero-spacer {
+  height: 60vh;
 }
 
 .hero-inner {
   width: 100%;
+  transform-origin: center center;
 }
 
 .hero h1 {
@@ -229,7 +240,7 @@ h2 {
 
 .contact-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1.5fr 1fr;
   gap: 2rem;
 }
 
@@ -239,8 +250,15 @@ h2 {
   margin: 0 0 0.2rem;
 }
 
-.contact-title,
+.contact-title {
+  color: var(--footer-text);
+  margin: 0 0 0.6rem;
+}
+
 .contact-email {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
   color: var(--footer-text);
   margin: 0 0 0.6rem;
 }
@@ -250,6 +268,12 @@ h2 {
   align-items: center;
   gap: 0.7rem;
   margin: 0;
+}
+
+.contact-address {
+  color: var(--footer-text);
+  margin: 0;
+  margin-left: calc(24px + 0.7rem);
 }
 
 .contact-links {
@@ -281,10 +305,6 @@ h2 {
 @media (max-width: 600px) {
   .contact-grid {
     grid-template-columns: 1fr;
-  }
-
-  .hero {
-    padding: 3.5rem 1rem 6rem;
   }
 
   .hero h1 {

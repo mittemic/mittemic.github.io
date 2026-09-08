@@ -3,7 +3,7 @@
     "year": 2026,
     "title": "OptiGob 2.0: A Model-Driven Approach for Exploring Agri-Sustainability Projections",
     "authors": ["Michael Mittermaier", "David Styles", "Judith Michael"],
-    "venue": "Workshop on Sustainability and Modeling, 2026",
+    "venue": "Sustainability and Modeling at MODELS 2026",
     "link": {
       "url": "https://doi.org/10.5283/epub.79794",
       "label": "DOI 10.5283/epub.79794"
@@ -26,7 +26,10 @@
       "Sarah K. Howard"
     ],
     "venue": "Educator Symposium at MODELS 2026",
-    "link": null
+    "link": {
+		"url": https://doi.org/10.1145/3837062.3838920
+		"label": "DOI 10.1145/3837062.3838920"
+	}
   },
   {
     "year": 2026,
